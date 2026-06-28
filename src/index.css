@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-bark: #111827;
+  --color-bark-light: #4b5563;
+  --color-sand: #eef2f7;
+  --color-sand-dark: #d8dee8;
+  --color-cream: #f6f8fb;
+  --color-clay: #2563eb;
+  --color-clay-dark: #1d4ed8;
+  --color-terracotta: #f97316;
+  --color-moss: #059669;
+  --color-moss-dark: #047857;
+  --color-sky: #0891b2;
+  --color-amber: #d97706;
+  --color-ember: #dc2626;
+  --color-surface: #ffffff;
+  --color-codeblock: #111827;
+}
+
+.dark {
+  --color-bark: #f3f4f6;
+  --color-bark-light: #aeb7c4;
+  --color-sand: #1f2937;
+  --color-sand-dark: #374151;
+  --color-cream: #0f172a;
+  --color-clay: #60a5fa;
+  --color-clay-dark: #93c5fd;
+  --color-terracotta: #fb923c;
+  --color-moss: #34d399;
+  --color-moss-dark: #6ee7b7;
+  --color-sky: #38bdf8;
+  --color-amber: #fbbf24;
+  --color-ember: #f87171;
+  --color-surface: #111827;
+  --color-codeblock: #020617;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 16px;
+  background: var(--color-cream);
+  color: var(--color-bark);
+}
+
+#root {
+  min-height: 100svh;
+}
+
+.bounce-hover {
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+.bounce-hover:hover {
+  transform: translateY(-1px);
+}
+.bounce-hover:active {
+  transform: translateY(0);
+}
+
+/* Gentle float for decorative elements */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Slide up on page load */
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-slide-up {
+  animation: slideUp 0.4s ease-out;
+}
+
+input,
+textarea,
+select {
+  background-color: var(--color-surface);
+  color: var(--color-bark);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--color-bark-light);
+  opacity: 0.75;
+}
+
+button,
+a,
+input,
+textarea,
+select {
+  outline-color: var(--color-clay);
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="A-chan squared">
+  <rect width="512" height="512" rx="96" fill="#111827"/>
+  <path d="M150 106h178c28 0 50 22 50 50v250H178c-28 0-50-22-50-50V128c0-12 10-22 22-22Z" fill="#f6f8fb"/>
+  <path d="M178 106v228c0 14 11 25 25 25h175v47H178c-28 0-50-22-50-50V128c0-12 10-22 22-22h28Z" fill="#d8dee8"/>
+  <path d="M196 174h118M196 222h86M196 270h118" stroke="#2563eb" stroke-width="24" stroke-linecap="round"/>
+  <path d="m292 316 36 36 76-88" fill="none" stroke="#059669" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="382" cy="134" r="42" fill="#fbbf24"/>
+  <text x="364" y="151" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="46" font-weight="800" fill="#111827">A</text>
+  <text x="403" y="126" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#111827">2</text>
+</svg>

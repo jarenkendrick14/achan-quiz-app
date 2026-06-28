@@ -1,0 +1,72 @@
+import { Quiz } from '../types'
+
+export const sampleQuiz: Quiz = {
+  id: 'sample_quiz_1',
+  title: 'Web Development Basics',
+  description: 'Test your knowledge of HTML, CSS, and JavaScript fundamentals',
+  category: 'technical',
+  createdAt: new Date().toISOString(),
+  questions: [
+    {
+      id: 'sq_1',
+      type: 'multiple-choice',
+      text: 'What does HTML stand for?',
+      options: [
+        'Hyper Text Markup Language',
+        'High Tech Modern Language',
+        'Home Tool Markup Language',
+        'Hyper Transfer Markup Language',
+      ],
+      correctAnswer: 0,
+      tags: ['html', 'basics'],
+    },
+    {
+      id: 'sq_2',
+      type: 'true-false',
+      text: 'CSS stands for Cascading Style Sheets.',
+      options: ['True', 'False'],
+      correctAnswer: 0,
+      tags: ['css', 'basics'],
+    },
+    {
+      id: 'sq_3',
+      type: 'fill-blank',
+      text: 'The JavaScript keyword used to declare a variable that cannot be reassigned is ___.',
+      options: null,
+      correctAnswer: 'const',
+      tags: ['javascript', 'variables'],
+    },
+    {
+      id: 'sq_4',
+      type: 'multiple-choice',
+      text: 'Which CSS property is used to change the text color?',
+      options: ['font-color', 'text-color', 'color', 'foreground-color'],
+      correctAnswer: 2,
+      tags: ['css', 'properties'],
+    },
+    {
+      id: 'sq_5',
+      type: 'true-false',
+      text: 'JavaScript is a statically typed language.',
+      options: ['True', 'False'],
+      correctAnswer: 1,
+      tags: ['javascript', 'basics'],
+    },
+    {
+      id: 'sq_6',
+      type: 'fill-blank',
+      text: 'In HTML, the tag used to create a hyperlink is the ___ tag.',
+      options: null,
+      correctAnswer: 'a',
+      tags: ['html', 'elements'],
+    },
+    {
+      id: 'sq_7',
+      type: 'multiple-choice',
+      text: 'Which of the following is NOT a JavaScript data type?',
+      options: ['String', 'Boolean', 'Float', 'Undefined'],
+      correctAnswer: 2,
+      tags: ['javascript', 'data types'],
+    },
+  ],
+}
